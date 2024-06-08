@@ -1,3 +1,3 @@
-# Supernova wiki oficial
+# 𝐒𝐮𝐩𝐞𝐫𝐧𝐨𝐯𝐚 𝐍𝐞𝐭𝐰𝐨𝐫𝐤
 
 
