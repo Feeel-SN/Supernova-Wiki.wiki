@@ -1,3 +1,3 @@
-# 𝐒𝐮𝐩𝐞𝐫𝐧𝐨𝐯𝐚 𝐍𝐞𝐭𝐰𝐨𝐫𝐤
+# 𝗦𝗨𝗣𝗘𝗥𝗡𝗢𝗩𝗔 𝗡𝗘𝗧𝗪𝗢𝗥𝗞 [🌌](https://emojiterra.com/es/via-lactea/)
 
 
